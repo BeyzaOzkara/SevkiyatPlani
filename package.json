@@ -1,0 +1,17 @@
+{
+  "name": "sevkiyat-planlama",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build -- --base=/ && node server.js",
+    "test": "node --test data.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.0"
+  }
+}
